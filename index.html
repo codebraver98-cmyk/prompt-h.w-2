@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAW & CARE | Pet Wellness</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #FAF8F1;
+    font-family: 'DM Sans', sans-serif;
+    color: #344C3D;
+}
+
+/* NAVIGATION */
+
+nav {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #496B52;
+}
+
+.logo span {
+    color: #E9A78E;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #526354;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #E9A78E;
+}
+
+.nav-btn {
+    background: #496B52;
+    color: white;
+    text-decoration: none;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #E9A78E;
+    transform: translateY(-3px);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    padding: 55px 8% 75px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.tagline {
+    display: inline-block;
+    background: #E9EFE4;
+    color: #496B52;
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(45px, 5.5vw, 76px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+h1 span {
+    color: #E6A58C;
+}
+
+.hero-content p {
+    color: #7B857A;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 440px;
+    margin-bottom: 32px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 16px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #496B52;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #344C3D;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #496b5230;
+}
+
+.secondary-btn {
+    border: 1.5px solid #496B52;
+    color: #496B52;
+}
+
+.secondary-btn:hover {
+    background: #E9EFE4;
+    transform: translateY(-4px);
+}
+
+/* HERO IMAGE */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-wrapper {
+    width: 100%;
+    max-width: 510px;
+    height: 490px;
+    border-radius: 48% 48% 35% 35%;
+    overflow: hidden;
+    background: #E9D9C7;
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.5s;
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* FLOATING LABEL */
+
+.floating-label {
+    position: absolute;
+    bottom: 35px;
+    left: -30px;
+    background: white;
+    padding: 17px 23px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #00000012;
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating-label strong {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    color: #496B52;
+}
+
+.floating-label p {
+    font-size: 11px;
+    color: #92998D;
+    margin-top: 4px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .image-wrapper {
+        height: 430px;
+    }
+
+    .floating-label {
+        left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-btn {
+        padding: 11px 16px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .image-wrapper {
+        height: 340px;
+    }
+
+    .floating-label {
+        bottom: 15px;
+        padding: 13px 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">PAW<span> & </span>CARE.</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Our Services</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <a href="#" class="nav-btn">Let's Talk ↗</a>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="tagline">
+            ✦ MORE LOVE, MORE PAWS
+        </div>
+
+        <h1>
+            Little paws.<br>
+            <span>BIG LOVE.</span><br>
+            Happy lives.
+        </h1>
+
+        <p>
+            Because they deserve more than just care.
+            Give your furry best friends the love,
+            attention, and wellness they need to live
+            their happiest lives.
+        </p>
+
+        <div class="buttons">
+            <a href="#services" class="primary-btn">
+                Explore Our Services →
+            </a>
+
+            <a href="#booking" class="secondary-btn">
+                Book a Visit ↗
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="image-wrapper">
+            <img
+            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1000"
+            alt="Adorable happy dog">
+        </div>
+
+        <div class="floating-label">
+            <strong>Happy pets, happy hearts! ♡</strong>
+            <p>Care that comes from the heart.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
